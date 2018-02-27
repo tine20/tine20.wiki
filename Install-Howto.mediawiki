@@ -278,6 +278,3 @@ http://www.andysblog.de/tine-2-0-lighttpd-als-webserver
 
 * Install HowTo (in german) Tine 2.0, Debian Wheezy und PostgreSQL
 http://www.andysblog.de/tine-2-0-debian-wheezy-und-postgresql
-
-
-[[Category:Administrators]]

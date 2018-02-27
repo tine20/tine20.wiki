@@ -1,0 +1,45 @@
+== Server requirements ==
+
+=== General ===
+* Webserver (e. g. [http://httpd.apache.org/ Apache Webserver], [http://www.iis.net/ Microsoft IIS],...)
+Note: if you want to use device-syncing like ActiveSync or CalDAV/WebDAV, '''Microsoft IIS'''  is '''not''' recommended. There is no working configuration known of the necessary redirects within IIS!
+
+* Database server
+** [http://www.mysql.com/ MySQL] 5.0 or later
+* [http://www.php.net/ PHP] 5.3
+
+===  PHP Extensions ===
+'''Required'''
+* ctype
+* date
+* xml
+* dom
+* SimpleXML
+* gd
+* hash
+* iconv
+* json
+* mcrypt
+* mysql
+* pdo_mysql
+* SPL
+* zip
+
+'''Optional'''
+* APC (recommended, enables caching)
+* LDAP
+* Memcache
+
+For a detailed overview have a look at http://framework.zend.com/manual/1.12/en/requirements.introduction.html (but only the listed ones are required for running Tine20).
+
+== Client requirements ==
+
+=== Supported browsers ===
+* Mozilla Firefox 10.0 or later
+* Microsoft Internet Explorer 9 or later
+* Apple Safari 5.1 or later
+* Google Chrome / Chromium 20 or later
+
+For security reasons, we recommend always to use the latest version!
+
+'''Important notice:''' It's not recommented to use Google Gears any more. Google discontinued development in Feb. 2010 and Tine20 users reported issues using Gears in Chrome!

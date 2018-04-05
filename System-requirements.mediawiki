@@ -1,9 +1,7 @@
 == Server requirements ==
 
 === General ===
-* Webserver (e. g. [http://httpd.apache.org/ Apache Webserver], [http://www.iis.net/ Microsoft IIS],...)
-Note: if you want to use device-syncing like ActiveSync or CalDAV/WebDAV, '''Microsoft IIS'''  is '''not''' recommended. There is no working configuration known of the necessary redirects within IIS!
-
+* Webserver (e. g. [http://httpd.apache.org/ Apache Webserver], Nginx,...)
 * Database server
 ** [http://www.mysql.com/ MySQL] 5.4 or later
 * [http://www.php.net/ PHP] 5.6
@@ -35,11 +33,10 @@ For a detailed overview have a look at http://framework.zend.com/manual/1.12/en/
 == Client requirements ==
 
 === Supported browsers ===
-* Mozilla Firefox 10.0 or later
-* Microsoft Internet Explorer 9 or later
-* Apple Safari 5.1 or later
-* Google Chrome / Chromium 20 or later
+* Mozilla Firefox Version 38 (ESR) or later
+* Microsoft Internet Explorer 11 or later
+* Apple Safari 9 or later
+* Chrome Version 36 or later
+* Microsoft Edge 38 or later
 
 For security reasons, we recommend always to use the latest version!
-
-'''Important notice:''' It's not recommented to use Google Gears any more. Google discontinued development in Feb. 2010 and Tine20 users reported issues using Gears in Chrome!

@@ -8,20 +8,19 @@
 
 ===  PHP Extensions ===
 '''Required'''
-* ctype
-* date
-* xml
-* dom
-* SimpleXML
-* gd
-* hash
-* iconv
 * json
-* mcrypt
-* mysql
-* pdo_mysql
+* gd
+* date
 * SPL
+* SimpleXML
+* ctype
+* dom
+* openssl
+* iconv
 * zip
+* xml
+* hash
+* mbstring
 
 '''Optional'''
 * Redis

@@ -1,6 +1,6 @@
 This guide describes how to install Tine20 in a MySQL database (including account and authentication backend).
 
-Check the [[System_requirements|system requirements]] to find out, which other databases are  supported and adapt the configuration to your needs.
+Check the [[System_requirements|EN:system requirements]] to find out, which other databases are  supported and adapt the configuration to your needs.
 
 
 
@@ -18,46 +18,58 @@ If you choose this installation method, you can skip steps 2 and 3 (Base configu
 
 1. Add the repository to /etc/apt/sources.list.d/tine20org.list
 
-
 Ubuntu (only works for 14.04 and 16.04)
- echo "deb https://packages.tine20.org/ubuntu $(lsb_release -sc) stable" > /etc/apt/sources.list.d/tine20org.list
-
+``` 
+echo "deb https://packages.tine20.org/ubuntu $(lsb_release -sc) stable" > /etc/apt/sources.list.d/tine20org.list
+```
 OR
- echo "deb https://packages.tine20.org/ubuntu trusty stable" > /etc/apt/sources.list.d/tine20org.list
-
+```
+echo "deb https://packages.tine20.org/ubuntu trusty stable" > /etc/apt/sources.list.d/tine20org.list
+```
 Debian (8/9)
- echo "deb https://packages.tine20.org/debian $(lsb_release -sc) stable" > /etc/apt/sources.list.d/tine20org.list
-
+```
+echo "deb https://packages.tine20.org/debian $(lsb_release -sc) stable" > /etc/apt/sources.list.d/tine20org.list
+```
 OR
- echo "deb https://packages.tine20.org/debian jessie stable" > /etc/apt/sources.list.d/tine20org.list
-
+```
+echo "deb https://packages.tine20.org/debian jessie stable" > /etc/apt/sources.list.d/tine20org.list
+```
 
 2. Import the key (as root or with sudo)
 
 (new repo key id since 2016-11-24)
 
- apt-key adv --recv-keys --keyserver keys.gnupg.net 8825FD82
+```
+apt-key adv --recv-keys --keyserver keys.gnupg.net 8825FD82
+```
 
 if you get this error:
 
-    gpg: failed to start the dirmngr '/usr/bin/dirmngr': No such file or directory
-    gpg: connecting dirmngr at '/tmp/apt-key-gpghome.wmr2cMEj2F/S.dirmngr' failed: No such file or directory
-    gpg: keyserver receive failed: No dirmngr
+```
+gpg: failed to start the dirmngr '/usr/bin/dirmngr': No such file or directory
+gpg: connecting dirmngr at '/tmp/apt-key-gpghome.wmr2cMEj2F/S.dirmngr' failed: No such file or directory
+gpg: keyserver receive failed: No dirmngr
+```
 
 you need to install the dirmngr:
 
-    apt install dirmngr
+```
+apt install dirmngr
+```
 
 or download via wget from the repo and use "apt-key add"
 
 3. Update sources (as root or with sudo)
 
- apt-get update
-
+```
+apt-get update
+```
 
 4. Install Tine 2.0 (as root or with sudo)
 
+ ```
  apt-get install tine20
+ ```
 
 
 5. go to http://www.tine20.org/wiki/index.php/Admins/Install_Howto#Start_the_setup_GUI
@@ -68,13 +80,14 @@ First import the public key used to sign the repository:<b/>
 
 
 Then create the file ''/etc/yum.repos.d/tine20.org.repo'' with following content:
- [tine20.org-stable] 
- name=Tine20.org repository
- baseurl=http://packages.tine20.org/fedora/stable/$releasever/$basearch
- enabled=1
- gpgcheck=1
- gpgkey=http://packages.tine20.org/fedora/repo-key.asc
-
+```
+[tine20.org-stable] 
+name=Tine20.org repository
+baseurl=http://packages.tine20.org/fedora/stable/$releasever/$basearch
+enabled=1
+gpgcheck=1
+gpgkey=http://packages.tine20.org/fedora/repo-key.asc
+```
 
 Now update the metadata cache...
 
@@ -137,7 +150,7 @@ After you have read the license and privacy policy, accept both by checking the 
 
 If all checks are successfull, you see a green check mark behind them and you can continue.
 
-If one or more checks failed, you have to fix these problems first. See the [[System_requirements|system requirements]] and [[FAQ|FAQ]] for first point of help and consult your PHP and database server documentation.
+If one or more checks failed, you have to fix these problems first. See the [[System_requirements|EN:system requirements]] and [[FAQ|EN:FAQ]] for first point of help and consult your PHP and database server documentation.
 
 
 ## Config Manager
@@ -232,7 +245,7 @@ Allows you to (temporary) enable/disable installed applications and configure th
 
 Tine20 Logfile (inside the database).
 
-How to purge old entries, see the [[FAQ|FAQ]].
+How to purge old entries, see the [[FAQ|EN:FAQ]].
 
 ## Shared Tags
 
@@ -240,9 +253,9 @@ Here you can create tags that are available for all users in specified/all appli
 
 ## Importing
 
-If you migrate from Egroupware, see the [[eGW Migration Howto|eGW Migration Howto]].
+If you migrate from Egroupware, see the [[eGW Migration Howto|EN:eGW Migration Howto]].
 
-If you plan to import users from a CSV-File, see the [[User Import Howto|User Import Howto]].
+If you plan to import users from a CSV-File, see the [[User Import Howto|EN:User Import Howto]].
 
 ## Optimizing server settings for tine 2.0
 

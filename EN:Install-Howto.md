@@ -72,7 +72,6 @@ Then create the file ''/etc/yum.repos.d/tine20.org.repo'' with following content
  name=Tine20.org repository
  baseurl=http://packages.tine20.org/fedora/stable/$releasever/$basearch
  enabled=1
- #metadata_expire=7d
  gpgcheck=1
  gpgkey=http://packages.tine20.org/fedora/repo-key.asc
 
@@ -110,8 +109,6 @@ You can copy and adapt the sample file (config.inc.php.dist) or create your own 
 
 The user you specify here is just for entering the setup. For administrating you will create an initial admin user during the setup process.
 
-
-
 # Preparing the database
 
 Connect to your MySQL database server using your favorite client. Create a database with UTF8 charset and connect user with the data you had entered into the 'database' array of your 'config.inc.php':
@@ -121,8 +118,6 @@ Connect to your MySQL database server using your favorite client. Create a datab
 
 The first command creates the database 'tine20db'. The second one adds a user 'tine20user' with password 'tine20pw' and all privileges on the previously created database. Connections of that user are allowed only from localhost.
 
-
-
 ## Start the setup GUI
 
 Open your favorite web browser and go to http://your_webserver/path_to_tine/setup.php
@@ -130,19 +125,19 @@ Open your favorite web browser and go to http://your_webserver/path_to_tine/setu
 Log in with the username/password you filled into the 'setupuser' array of your config.inc.php.
 
 
-### Terms and conditions
+## Terms and conditions
 
 After you have read the license and privacy policy, accept both by checking the two boxes below them and clicking the 'Accept' button.
 
 
-### Setup Checks
+## Setup Checks
 
 If all checks are successfull, you see a green check mark behind them and you can continue.
 
 If one or more checks failed, you have to fix these problems first. See the [[System_requirements|system requirements]] and [[FAQ|FAQ]] for first point of help and consult your PHP and database server documentation.
 
 
-### Config Manager
+## Config Manager
 
 The 'setup authentication' and 'database' related fields should already been filled correctly by the information you had entered in config.inc.php.
 
@@ -162,7 +157,7 @@ To save your settings, click the 'save config' button. If your config.inc.php is
 Even if you haven't changed anything, you should re-save the file, because the password of your setup user is encrypted and replaced in your configuration file.
 
 
-### Authentication/Accounts
+## Authentication/Accounts
 
 Authentication provider: This is the system Tine20 authenticate against. Leave the backend at 'SQL' and enter an initial admin login name and password. This account you can use later for administrating your installation. Leave all other fields at their default.
 
@@ -177,20 +172,20 @@ Redirect settings: Configure redirecting to a different page then the login scre
 If you have finished filling this dialog, click to 'Save config and install'. This could take a short while. Setup creates the initial database and configuration.
 
 
-### Email
+## Email
 
 If you plan to use FeLaMiMail, you have to configure your Imap and Smtp server here. If you need notifcation (e. g. from calendar events), you only need to fill the Stmp section. Otherwise you can leave all untouched here.
 
 If you make any changes, save them by clicking to 'Save config'.
 
 
-### Application Manager
+## Application Manager
 
 This menu allows you to install/uninstall different modules of Tine20. Right-click and choose 'Install application' creates the neccessary requirements in your database and allow users to access this applications.
 
 There are three applications preinstalled (Tinebase, Admin, Addressbook). They are neccessary for Tine20. Uninstalling will damage your installation!
 
-### Securing your Tine20 installation
+## Securing your Tine20 installation
 
 The folder containing your Tine20 installation, needs just to be readable by the user account your webserver is executed as.
 
@@ -198,58 +193,53 @@ If you want your config.inc.php to be updated via GUI, then this is the only fil
 
 
 
-## Administrating Tine20 (Optional)
+# Administrating Tine20 (Optional)
 
 After finishing the setup process, go to the Tine20 login page http://your_webserver/path_to_tine/ and login with the initial admin account you had created. Click to the tab 'Tine 2.0' and choose the 'Admin' module.
 
 
-### User
+## User
 
 Here you can add/modify/remove/enable/disable users to/of your installation. Every user has to be member of at least one (primary) group.
 
 
-### Groups
+## Groups
 
 Here you can add/modify/remove groups to/of your installation. Users can be member in any number of groups.
 
 
-### Roles
+## Roles
 
 Roles allow you to specify privileges based on groups.
 
 Example: If you want to allow/disallow a group to access the calendar, you create roles with the corresponding privileges and add the groups to them.
 
 
-### Computers
+## Computers
 
 If you manage Samba with your Tine20 installation, you can add machine accounts here.
 
 
-### Applications
+## Applications
 
 Allows you to (temporary) enable/disable installed applications and configure them (if settings are available) by right-clicking.
 
 
-### Access Log
+## Access Log
 
 Tine20 Logfile (inside the database).
 
 How to purge old entries, see the [[FAQ|FAQ]].
 
-
-### Shared Tags
+## Shared Tags
 
 Here you can create tags that are available for all users in specified/all applications.
-
-
 
 ## Importing
 
 If you migrate from Egroupware, see the [[eGW Migration Howto|eGW Migration Howto]].
 
 If you plan to import users from a CSV-File, see the [[User Import Howto|User Import Howto]].
-
-
 
 ## Optimizing server settings for tine 2.0
 
@@ -262,7 +252,6 @@ add/change the following settings in your php.ini
 see also:
 http://php.net/manual/de/zlib.configuration.php and
 https://www.tine20.org/forum/viewtopic.php?f=10&t=4582
-
 
 ## More installation related information
 

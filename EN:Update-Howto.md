@@ -12,22 +12,14 @@ more information on this topic.
 -   Download the latest version from <http://www.tine20.org/download/>
     and unpack it. If you use ActiveSync unpack it to the same folder.
 
-<!-- -->
-
 -   Copy the config.inc.php & .htaccess from your working installation
     to the new folder.
-
-<!-- -->
 
 -   If you have additional themes installed, you have to copy them also
     to the new folder.
 
-<!-- -->
-
 -   Set file permissions (owner, rights, etc) to secure your
-    installation. See the [Install HowTo] for more details.
-
-<!-- -->
+    installation. See the [[Install Howto|EN:Install Howto]] for more details.
 
 -   Replace the folder with your old Tine20 version with the one
     containing the new one.
@@ -45,8 +37,6 @@ It\'s up to you, which one you prefer.
 -   Open your browser, call your Tine setup page
     (http://your\_webserver/path\_to\_tine/setup.php) and login with the
     setup user account defined in your config.inc.php.
-
-<!-- -->
 
 -   You will be automatically brought to the \'Application Manager\'.
     All applications that need to be updates are preselected by default.
@@ -98,6 +88,7 @@ External links
 
 -   <http://www.andysblog.de/updaten-von-tine-2-0> (german)
 -   <http://www.andysblog.de/installation-von-tine-2-0-1-uberarbeit>
+
 
   [Backup and Restore]: Backup_and_Restore "wikilink"
   [Install HowTo]: Admins/Install_Howto "wikilink"

@@ -128,10 +128,10 @@ The user you specify here is just for entering the setup. For administrating you
 # Preparing the database
 
 Connect to your MySQL database server using your favorite client. Create a database with UTF8 charset and connect user with the data you had entered into the 'database' array of your 'config.inc.php':
-
- mysql> CREATE DATABASE tine20db DEFAULT CHARACTER SET 'UTF8';
- mysql> GRANT ALL PRIVILEGES ON tine20db.* TO 'tine20user'@'localhost' IDENTIFIED BY 'tine20pw';
-
+~~~
+mysql> CREATE DATABASE tine20db DEFAULT CHARACTER SET 'UTF8';
+mysql> GRANT ALL PRIVILEGES ON tine20db.* TO 'tine20user'@'localhost' IDENTIFIED BY 'tine20pw';
+~~~
 The first command creates the database 'tine20db'. The second one adds a user 'tine20user' with password 'tine20pw' and all privileges on the previously created database. Connections of that user are allowed only from localhost.
 
 ## Start the setup GUI
@@ -261,10 +261,10 @@ If you plan to import users from a CSV-File, see the [[User Import Howto|EN:User
 
 Tine 2.0 sends a lot of data when request are sent to it. An (optional) possible solution is to enable the zlib compression within PHP5. For that
 add/change the following settings in your php.ini
-
-  zlib.output_compression = On
-  zlib.output_compression_level = -1
-
+```
+zlib.output_compression = On
+zlib.output_compression_level = -1
+```
 see also:
 http://php.net/manual/de/zlib.configuration.php and
 https://www.tine20.org/forum/viewtopic.php?f=10&t=4582

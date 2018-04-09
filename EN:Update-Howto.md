@@ -4,7 +4,7 @@ General steps
 ### Backup
 
 Before you start, always create a backup of your Tine20 files and your
-database! Never start without a backup! See [Backup and Restore] for
+database! Never start without a backup! See [[Backup and Restore|EN:Backup and Restore]] for
 more information on this topic.
 
 ### Replacing the files

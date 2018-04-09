@@ -6,3 +6,4 @@ Everyone is invited to contribute to this wiki!
 
 
 [[German|DE:Home]]
+[[English|EN:Home]]

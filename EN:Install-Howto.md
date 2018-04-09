@@ -90,7 +90,9 @@ Tine20 requires a minimal configuration file, that contains at least information
 
 You can copy and adapt the sample file (config.inc.php.dist) or create your own config.inc.php with the following content:
 
- <?php
+
+```
+<?php
    return array(
      'database' => array(
        'host'        => '{Database hostname}',
@@ -106,6 +108,7 @@ You can copy and adapt the sample file (config.inc.php.dist) or create your own 
        'password'    => 'setup'
      ),
    );
+```
 
 The user you specify here is just for entering the setup. For administrating you will create an initial admin user during the setup process.
 

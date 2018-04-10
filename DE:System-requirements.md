@@ -1,1 +1,1 @@
-See: [[DE:System requirements]]
+See: [[EN:System requirements]]

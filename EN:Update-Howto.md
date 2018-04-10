@@ -81,7 +81,11 @@ So currently (October 2017) we have the following (possible) update path
 
 2017.02 -\> 2017.08 Community Edition
 
+2017.08 -\> 2018.02 Community Edition
+
 2016.11, 2017.02 -\> 2017.11 Business Edition
+
+2017.11, 2017.08, 2018.02 -> 2018.11 Business Edition (not yet available)
 
 External links
 --------------

@@ -1,9 +1,9 @@
 - [[German|DE:Home]]
     - [[System requirements|DE:System requirements]]
-    - [[Installation Howto|DE:Installation Howto]]
+    - [[Install Howto|DE: Install Howto]]
     - [[Update Howto|DE:Update Howto]]
 
 - [[English|EN:Home]]
     - [[System requirements|EN:System requirements]]
-    - [[Installation Howto|EN:Installation Howto]]
+    - [[Install Howto|EN:Install Howto]]
     - [[Update Howto|EN:Update Howto]]

@@ -4,10 +4,6 @@ This wiki is supposed to be available in English (prefix: EN:) and German (prefi
 
 Everyone is invited to contribute to this wiki!
 
-[[German|DE:Home]]
-
-[[English|EN:Home]]
-
 # Guidelines
 * Use markdown only
 * If you add a page, add for German and English, if you only want to contribute to one language, put a link to the page with content e.g. "not yet in English, see German page: yourlink". Also add your pages to the sidebar!

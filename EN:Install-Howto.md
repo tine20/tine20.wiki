@@ -271,6 +271,8 @@ https://www.tine20.org/forum/viewtopic.php?f=10&t=4582
 
 ## More installation related information
 
+* Install/Configuration tutorial 02.2018: https://michaelspahn.de/tine-20/tine-20-the-installation/
+
 * Install/Configuration HowTo (in german) for version Milan (2012-03): 
 http://www.pro-linux.de/artikel/2/1570/tine-20-installation-und-grundkonfiguration.html
 

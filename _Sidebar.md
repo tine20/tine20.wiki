@@ -10,4 +10,4 @@
     - [[Install Howto|EN:Install Howto]]
     - [[Update Howto|EN:Update Howto]]
     - [[FAQ|EN:FAQ]]
-    - [[Migrating Postgres-->MySQL|EN:Migrating Postgres-->MySQL]]
+    - [[Migrating Postgres-->MySQL|EN:Migrating Postgres to MySQL]]

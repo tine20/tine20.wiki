@@ -3,9 +3,11 @@
     - [[Install Howto|DE: Install Howto]]
     - [[Update Howto|DE:Update Howto]]
     - [[FAQ|DE:FAQ]]
+    - [[Migrating Postgres-->MySQL|DE:Migration von Postgres nach MySQL]]
 
 - [[English|EN:Home]]
     - [[System requirements|EN:System requirements]]
     - [[Install Howto|EN:Install Howto]]
     - [[Update Howto|EN:Update Howto]]
     - [[FAQ|EN:FAQ]]
+    - [[Migrating Postgres-->MySQL|EN:Migrating Postgres-->MySQL]]

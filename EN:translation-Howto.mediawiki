@@ -1,3 +1,19 @@
+=Translators=
+Tine 2.0 manages translations at [https://www.transifex.net/projects/p/tine20/ Transifex], a free Web-Service for open source projects.
+
+==Use Transifex==
+To translate Tine 2.0 into your language follow these simple steps:
+# Make yourself familiar with the [http://help.transifex.com/ Transifex Help]
+# [https://www.transifex.net/plans/signup/free/ Signup for free] as on open source translator
+# request  / join team for your language and wait for approval
+# [https://www.transifex.com/projects/p/tine20/ Start translating] in your language
+
+'''NOTE: Please use the Save & Exit Button to unlock your files after Translating'''
+
+==Wait for Sync==
+The translations done in Transifex are not automatically available in Tine 2.0 but will be synced from time to time from us.
+
+=Developers=
 ==Sync Transifex==
 
 see http://docs.transifex.com/client/setup/ for client installation.

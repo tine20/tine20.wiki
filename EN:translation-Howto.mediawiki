@@ -1,0 +1,51 @@
+==Sync Transifex==
+
+see http://docs.transifex.com/client/setup/ for client installation.
+
+- has been updated for 2017.08 -
+
+===Transifex => Tine 2.0===
+ # have a clean branch (for example master, 2016.03, ...)
+ git co master
+ git pull
+ 
+ # merge all langs (needs to be done in tine20 root dir)
+ $ vendor/bin/phing tx-pull 
+
+ # or alternatively merge one language (needs to be done in tine20 root dir)
+ tx pull -l ru
+
+ # if needed, we should checkout our de.po translations (if something was translated outside of transifex)
+ git checkout */translations/de.po
+
+ # push merged translations to transifex (only needed if something was translated outside of transifex)
+ # you might need the --force option (but be careful with that!)
+ tx push -t -l de
+
+ # commit lang updates 
+ git add */translations
+ git commit -m '#7086: update translation files'
+ 
+ git push gerrit HEAD:refs/for/master
+
+
+===Tine 2.0 => Transifex===
+ # update templates and push to transifex
+ vendor/bin/phing tx-push
+
+ # commit new pot files
+ git commit -a -m 'update lang templates'
+ git push gerrit HEAD:refs/for/master
+
+=== git po-merge helper ===
+
+to tell git how to merge po files.
+
+add this to your .git/config:
+
+po-merge-helper aktivieren (eintrag in .git/config)
+
+    [merge "pofile"]
+        name = merge po-files driver
+        driver = ./scripts/merge-po-files %A %O %B
+        recursive = binary

@@ -6,7 +6,7 @@ Server requirements
 -   Webserver (e. g. [Apache Webserver], Nginx,\...)
 -   Database server
     -   [MySQL] 5.4 or later
--   [PHP] 5.6
+-   [PHP] 5.6 or higher, 7.0 - 7.2 suggested
 
 ### PHP Extensions
 

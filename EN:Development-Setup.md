@@ -1,0 +1,56 @@
+# Tine 2.0 Development Setup
+
+COMING SOON: Docker development setup
+
+##Install webpack
+Beginning in June 2016, webpack (webpack.github.io) is mandatory to run your development installation. To start the webpack-dev-server run the following commands:
+
+   cd Tinebase/js
+   ./node_modules/webpack-dev-server/bin/webpack-dev-server.js --progress --watch --inline -d
+
+If your dev host is different from localhost (e.g. a virtual machine) you need to add the interface webpack-dev-server should bind to (0.0.0.0 binds to all):
+
+   --host 0.0.0.0 --public <hostname you access your dev install>
+
+If you use ssl, you need to to add your cert and key files:
+
+   --https --cert <your.cert.file> --key <your.key.file>
+
+If your Filesystem doesn't support events (vagrantfs/nfs) --watch won't work. Use:
+
+   --watch-poll
+
+If you don't want to develop javascript, you can speed up webpack-dev-server by leaving out development mode (-d) and dynamic reloads (--inline) and fs watching (--watch)
+
+**IMPORTANT: Starting end of 2016 webpack-dev-server is configured to act as a proxy for the application services (aka web server with PHP). Therefore you need to access your dev instance via the webpack-dev-server on port 10443**
+
+   https://<yourdevurl>:10443/
+
+For debugging webpack-dev-server the internal url might be useful:
+
+   https://<yourdevurl>:10443/webpack-dev-server
+
+It maybe worth mentioning that webpack-dev-server binds to localhost interface by default, even by setting a host explicitly the internal interface is used. If your Tine 2.0 devel system is a virtual machine you can bind to 0.0.0.0 to be reachable from outside (and configure your firewall for port 10443). Also the wiki shows an global installation therefore you need to set the library path correctly. 
+
+  export NODE_PATH=/usr/lib/node_modules/
+  webpack-dev-server --inline --host 0.0.0.0
+
+In case somebody needs it.
+
+EDIT: Johannes Weberhofer wrote an little startscript. You can start webpack-dev-server with "./start-webpack.sh" and stop it by "./start-webpack.sh stop". It may be useful to others. 
+
+```bash
+#!/bin/bash
+
+export NODE_PATH=/usr/lib/node_modules/
+
+DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
+TINE_JS="$DIR/Tinebase/js"
+
+if [ "$1" == "stop" ]; then
+  echo Stopping webpack.
+  kill $( cat $TINE_JS/webpack.pid )
+  rm -f $TINE_JS/webpack.pid
+  exit
+fi
+```

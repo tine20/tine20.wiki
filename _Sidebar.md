@@ -5,6 +5,7 @@
     - [[FAQ|DE:FAQ]]
     - [[Migrating Postgres-->MySQL|DE:Migration von Postgres nach MySQL]]
     - [[Translation Howto|DE:translation Howto]]
+    - [[Development Setup|EN:Development Setup]]
 
 - [[English|EN:Home]]
     - [[System requirements|EN:System requirements]]
@@ -13,3 +14,4 @@
     - [[FAQ|EN:FAQ]]
     - [[Migrating Postgres-->MySQL|EN:Migrating Postgres to MySQL]]
     - [[Translation Howto|EN:translation Howto]]
+    - [[Development Setup|EN:Development Setup]]

@@ -14,30 +14,30 @@ Download the latest version of Tine20 from http://www.tine20.org/download/ and u
 
 Alternatively you can install Debian/Ubuntu packages from the Tine 2.0 deb repository.
 
+*Note: Community Edition packages are only provided for the latest LTS releases of Ubuntu and Debian. If you have older versions, think about using the Tine 2.0 Business Edition.*
+
 If you choose this installation method, you can skip steps 2 and 3 (Base configuration file config.inc.php / Preparing the database) as this is handled already by the install script.
 
 1. Add the repository to /etc/apt/sources.list.d/tine20org.list
 
-Ubuntu (only works for 14.04 and 16.04)
+Ubuntu (only works for 18.04)
 ``` 
 echo "deb https://packages.tine20.org/ubuntu $(lsb_release -sc) stable" > /etc/apt/sources.list.d/tine20org.list
 ```
 OR
 ```
-echo "deb https://packages.tine20.org/ubuntu trusty stable" > /etc/apt/sources.list.d/tine20org.list
+echo "deb https://packages.tine20.org/ubuntu bionic stable" > /etc/apt/sources.list.d/tine20org.list
 ```
-Debian (8/9)
+Debian (9)
 ```
 echo "deb https://packages.tine20.org/debian $(lsb_release -sc) stable" > /etc/apt/sources.list.d/tine20org.list
 ```
 OR
 ```
-echo "deb https://packages.tine20.org/debian jessie stable" > /etc/apt/sources.list.d/tine20org.list
+echo "deb https://packages.tine20.org/debian stretch stable" > /etc/apt/sources.list.d/tine20org.list
 ```
 
 2. Import the key (as root or with sudo)
-
-(new repo key id since 2016-11-24)
 
 ```
 apt-key adv --recv-keys --keyserver keys.gnupg.net 8825FD82

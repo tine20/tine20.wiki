@@ -1,24 +1,24 @@
 From the beginning Tine 2.0 is separated into two layers. The PHP based backend which runs on the webserver and the JavaScript based frontend which runs in the browser on the users computer.
 
-##JSON-RPC
+## JSON-RPC
 
 These two layers communicate over [http://json-rpc.org/ JSON-RPC].  [http://json-rpc.org/ JSON-RPC] is a lightweight protocol which perfectly suites the needs of webbased applications, as we in fact can transport whole JavaScript arrays and objects. This makes creating the requests and parsing the response on the client side very trivial.
 Tine 2.0 speaks JSON-RPC version 2.0.
 
-##JSON-SMD
+## JSON-SMD
 
 Another important piece is [http://groups.google.com/group/json-schema/web/service-mapping-description-proposal JSON-SMD]. The Service Mapping Description (SMD) is a JSON representation of services and its parameters provided by a JSON-RPC server. If you are able retrieve the SMD you have a list of all functions available and accessible by your JSON-RPC client.
 
-##Putting it together
+## Putting it together
 
 As JSON-RPC is very easy to implement, you can find implementations for various languages. While the PHP JSON-RPC client is bundled with Tine 2.0, it is known that there also exist implementations for Java and Perl. The client bundled with Tine 2.0 also supports JSON-SMD.
 
-##How to retrieve the Service Mapping Description (SMD)
+## How to retrieve the Service Mapping Description (SMD)
 
 The Tine 2.0 JSON-RPC server delivers the JSON-SMD by sending a request with the method set to NULL and the request-type being application/json-rpc.
 Depending on the users rights, you will receive a list of all functions available. If you log in, you should request the SMD again.
 
-##Sending an JSON-RPC request
+## Sending an JSON-RPC request
 
 While the JSON-RPC protocoll is documented very well, you need to sent a special key after login. This key is called jsonKey and must be sent as header X-Tine20-JsonKey with any request after login. You receive the jsonKey in the resonse of a successful login. 
 Any Tine 2.0 application(tinebase, addressbook, callender,...) has its own namespace for method names. Any methods for the calendar are prefixed whit calendar for example.
@@ -27,7 +27,7 @@ If your implementation does not support JSON-SMD you can also simply have a look
 
 To find out what you need to sent, you can also install the Firebug extension in your Firefox browser and have a look at the requests sent by Tine 2.0.
 
-##A real life PHP example
+## A real life PHP example
 
 Based on Zend_Service_Client which adds a small layer on top of Zend_Json_Client we will provide you a small example how to add a new contact and a new lead over JSON-RPC.
 

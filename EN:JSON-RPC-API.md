@@ -31,6 +31,8 @@ To find out what you need to sent, you can also install the Firebug extension in
 
 Based on Zend_Service_Client which adds a small layer on top of Zend_Json_Client we will provide you a small example how to add a new contact and a new lead over JSON-RPC.
 
+The Client can be found in the Zend Framework library, which is part of Tine 2.0 -> https://github.com/tine20/zendframework1/blob/master/library/Zend/Service/Tine20.php
+
 ```php
  // url of your Tine 2.0 installation 
  $tine20Url = 'http://tine20/index.php';

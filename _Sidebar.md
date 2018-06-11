@@ -15,3 +15,4 @@
     - [[Migrating Postgres-->MySQL|EN:Migrating Postgres to MySQL]]
     - [[Translation Howto|EN:translation Howto]]
     - [[Development Setup|EN:Development Setup]]
+    - [[JSON-RPC API|EN:JSON-RPC API]]

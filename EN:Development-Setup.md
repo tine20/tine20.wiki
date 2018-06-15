@@ -2,6 +2,9 @@
 
 *COMING SOON: Docker development setup*
 
+## Install node 8+
+see https://nodejs.org/en/download/package-manager/
+
 ## Install webpack
 
 Beginning in June 2016, webpack (webpack.github.io) is mandatory to run your development installation. To start the webpack-dev-server run the following commands:

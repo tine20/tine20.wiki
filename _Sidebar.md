@@ -14,5 +14,6 @@
     - [[FAQ|EN:FAQ]]
     - [[Migrating Postgres-->MySQL|EN:Migrating Postgres to MySQL]]
     - [[Translation Howto|EN:translation Howto]]
+    - [[Build from git|EN:build from git]]
     - [[Development Setup|EN:Development Setup]]
     - [[JSON-RPC API|EN:JSON-RPC API]]

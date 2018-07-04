@@ -10,6 +10,7 @@ see https://nodejs.org/en/download/package-manager/
 Beginning in June 2016, webpack (webpack.github.io) is mandatory to run your development installation. To start the webpack-dev-server run the following commands:
 
     cd Tinebase/js
+    npm install
     ./node_modules/webpack-dev-server/bin/webpack-dev-server.js --progress --watch --inline -d
 
 If your dev host is different from localhost (e.g. a virtual machine) you need to add the interface webpack-dev-server should bind to (0.0.0.0 binds to all):

@@ -13,8 +13,7 @@ Beginning in June 2016, webpack (webpack.github.io) is mandatory to run your dev
     npm install
     npm start
 
-You can change the webpack configuration in the file https://github.com/tine20/tine20/blob/master/tine20/Tinebase/js/webpack.dev.js .
-The script "npm start" is defined here: https://github.com/tine20/tine20/blob/12b0c8d2524a56210fceff7c196df9e06b76ab12/tine20/Tinebase/js/package.json#L6
+You can change the webpack configuration in the file [Tinebase/js/webpack.dev.js](https://github.com/tine20/tine20/blob/master/tine20/Tinebase/js/webpack.dev.js). The script `npm start` is defined in the [Tinebase/js/package.json](https://github.com/tine20/tine20/blob/12b0c8d2524a56210fceff7c196df9e06b76ab12/tine20/Tinebase/js/package.json#L6)
 
 If your dev host is different from localhost (e.g. a virtual machine) you need to add the interface webpack-dev-server should bind to (0.0.0.0 binds to all):
 

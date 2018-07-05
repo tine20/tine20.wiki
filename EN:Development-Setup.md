@@ -11,7 +11,10 @@ Beginning in June 2016, webpack (webpack.github.io) is mandatory to run your dev
 
     cd Tinebase/js
     npm install
-    ./node_modules/webpack-dev-server/bin/webpack-dev-server.js --progress --watch --inline -d
+    npm start
+
+You can change the webpack configuration in the file https://github.com/tine20/tine20/blob/master/tine20/Tinebase/js/webpack.dev.js .
+The script "npm start" is defined here: https://github.com/tine20/tine20/blob/12b0c8d2524a56210fceff7c196df9e06b76ab12/tine20/Tinebase/js/package.json#L6
 
 If your dev host is different from localhost (e.g. a virtual machine) you need to add the interface webpack-dev-server should bind to (0.0.0.0 binds to all):
 
@@ -35,7 +38,7 @@ For debugging webpack-dev-server the internal url might be useful:
 
     https://<yourdevurl>:10443/webpack-dev-server
 
-It maybe worth mentioning that webpack-dev-server binds to localhost interface by default, even by setting a host explicitly the internal interface is used. If your Tine 2.0 devel system is a virtual machine you can bind to 0.0.0.0 to be reachable from outside (and configure your firewall for port 10443). Also the wiki shows an global installation therefore you need to set the library path correctly. 
+It maybe worth mentioning that webpack-dev-server binds to localhost interface by default, even by setting a host explicitly the internal interface is used. If your Tine 2.0 development system is a virtual machine you can bind to 0.0.0.0 to be reachable from outside (and configure your firewall for port 10443). Also the wiki shows an global installation therefore you need to set the library path correctly. 
 
     export NODE_PATH=/usr/lib/node_modules/
     webpack-dev-server --inline --host 0.0.0.0
@@ -58,4 +61,7 @@ if [ "$1" == "stop" ]; then
   rm -f $TINE_JS/webpack.pid
   exit
 fi
+
+# START COMMAND MISSING!
+# TODO: add "npm start" and save PID in $TINE_JS/webpack.pid
 ```

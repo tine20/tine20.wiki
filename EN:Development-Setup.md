@@ -64,3 +64,21 @@ fi
 # START COMMAND MISSING!
 # TODO: add "npm start" and save PID in $TINE_JS/webpack.pid
 ```
+
+## Run Unittests
+Before you push your changes or to test a new environment, you might want to run the PHP unit test suite. This is how it's done:
+
+```
+  cd /your/tine20/dir
+  vendor/bin/phing -logger phing.listener.DefaultLogger -Dconfigdir=/etc/tine20 phpunit-prepare phpunit-exec
+```
+
+you need a login user for the tests. it can be defined in the config.inc.php:
+
+```php
+  'login' =>
+    array (
+        'username' => 'user',
+        'password' => 'pass',
+  ),
+```

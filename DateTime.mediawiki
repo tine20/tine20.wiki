@@ -5,8 +5,6 @@ Several possible digital representations of time and date information and the fa
 
 Therefore '''we maintain strict rules''' for dealing with these kind of data to minimise the potential fault sources.
 
-[[image:Datatype date time.png|thumb|199px|[[Media:Datatype date time.png| DateTime handling in Tine 2.0]]]]
-
 ==Database layer==
 As any modern '''database''' supports some kind of a '''dateTime data type''', that format is to be used. This has the advantage, that time related stuff can be delegated to the database where it is computed with more performance in most cases.
 
@@ -55,5 +53,3 @@ All dateTime information are represented in '''[[wikipedia:Main Page | ISO 8601 
    fields: [{name: someDateField, type: 'date', format: 'c'}],
    ...
  })
-
-[[Category:Developers]]

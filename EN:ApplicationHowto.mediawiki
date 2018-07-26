@@ -1,4 +1,4 @@
-NOTE: this is deprecated: we use the doctrine ORM now for sql schema creation
+NOTE: this is deprecated and should be reworked: we use the doctrine ORM now for sql schema creation (see https://github.com/tine20/tine20/wiki/EN%3AModelConfiguration).
 
 have a look at the ExampleApp for the current state of the art application setup:
 https://github.com/tine20/tine20/tree/master/tine20/ExampleApplication

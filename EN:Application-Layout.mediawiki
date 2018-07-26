@@ -23,8 +23,6 @@ As a consequence the Tine 2.0 models are just simple data containers and have no
 ==Example Music Database==
 Let's draw the UML for a simple music database. The audio database is a iTunes XML file on the one hand and a SQL DB from MythTV on the other hand. For the moment we only access the database by our web frontend, so we only need a JSON frontend. The heart of the application is the controller. That's where all the domain logic and ACL checks are done. Note the model which is passed through all instances.
 
-[[image:MusicUML.png]]
-
 We follow a save request with a new album from the client. The Zend_Json_Server  hands an array to the Music_Json. It creates a Music_Model_Album record and does all the necessary conversions in the data structure. Moreover the Json frontend decides if the create or update action of the controller is to be used.
 
 The controller checks ACL, does the history logging, tagging and relations and all other domain logic. It decides which back-end is in charge and hands over the record to the back-end.

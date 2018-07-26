@@ -14,7 +14,7 @@
     - [[FAQ|EN:FAQ]]
     - [[Migrating Postgres-->MySQL|EN:Migrating Postgres to MySQL]]
     - [[Translation Howto|EN:translation Howto]]
-    - Development Docs and HowTos
+    - Developers
       - [[Build from git|EN:build from git]]
       - [[Development Setup|EN:Development Setup]]
       - [[ApplicationHowto|EN:ApplicationHowto]]

@@ -24,3 +24,4 @@
         - [[Application Layout|EN:Application Layout]]
         - [[JSON-RPC API|EN:JSON-RPC API]]
         - [[Configuration|EN:Configuration]]
+        - [[ModelConfiguration|EN:ModelConfiguration]]

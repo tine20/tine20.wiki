@@ -19,3 +19,4 @@
       - [[Build from git|EN:build from git]]
       - [[Development Setup|EN:Development Setup]]
       - [[JSON-RPC API|EN:JSON-RPC API]]
+      - [[Configuration|EN:Configuration]]

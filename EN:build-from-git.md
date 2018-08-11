@@ -4,7 +4,7 @@ cd /your/tine20/dir
 
 vendor/bin/phing
 
-After you build Tine2.0 to release code must add the following to your config.inc.php file:
+After you build Tine2.0 to release code you must add the following to your config.inc.php file:
 
 ,
 

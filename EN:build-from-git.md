@@ -7,6 +7,7 @@ vendor/bin/phing
 After you build Tine2.0 to release code must add the following to your config.inc.php file:
 
 ,
+
   'buildtype' => 'RELEASE'
 
 ,
@@ -14,7 +15,9 @@ After you build Tine2.0 to release code must add the following to your config.in
 If you want to work in the webpack development environment again just change it to: 
 
 ,
+
   'buildtype' => 'DEVELOPMENT'
+
 ,
 
 

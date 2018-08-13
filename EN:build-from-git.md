@@ -1,23 +1,22 @@
-To build the Release code:
+You can download the Tine20 source code using `git` and you'll require `composer` to be installed to install the dependencies:
 
-cd /your/tine20/dir
+```sh
+git clone https://github.com/tine20/tine20.git
+cd tine20/tine20
+composer install --prefer-source --no-interaction
+./vendor/bin/phing
+```
 
-vendor/bin/phing
+After you build Tine2.0 to release code you must add the following to your *config.inc.php* file:
 
-After you build Tine2.0 to release code you must add the following to your config.inc.php file:
-
-,
-
-  'buildtype' => 'RELEASE'
-
-,
+```php
+  'buildtype' => 'RELEASE',
+```
 
 If you want to work in the webpack development environment again just change it to: 
 
-,
-
-  'buildtype' => 'DEVELOPMENT'
-
-,
+```php
+  'buildtype' => 'DEVELOPMENT',
+```
 
 

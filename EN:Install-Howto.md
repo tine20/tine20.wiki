@@ -8,7 +8,7 @@ Check the [[System_requirements|EN:system requirements]] to find out, which othe
 
 ## Download from tine20.org
 
-Download the latest version of Tine20 from http://www.tine20.org/download/ and unzip the archive into your documentroot (or a subfolder) of your webserver.
+Download the latest version of Tine20 from https://packages.tine20.org/source/ and unzip the archive(s) into your document root (or a subfolder) of your webserver.
 
 ## Install Debian/Ubuntu packages
 

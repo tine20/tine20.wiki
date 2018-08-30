@@ -1,4 +1,4 @@
-This guide describes how to install Tine20 in a MySQL database (including account and authentication backend).
+This guide describes how to install Tine 2.0 in a MySQL database (including account and authentication backend).
 
 Check the [[System_requirements|EN:system requirements]] to find out, which other databases are  supported and adapt the configuration to your needs.
 
@@ -8,7 +8,7 @@ Check the [[System_requirements|EN:system requirements]] to find out, which othe
 
 ## Download from tine20.org
 
-Download the latest version of Tine20 from https://packages.tine20.org/source/ and unzip the archive(s) into your document root (or a subfolder) of your webserver.
+Download the latest version of Tine 2.0 from https://packages.tine20.org/source/ and unzip the archive(s) into your document root (or a subfolder) of your webserver.
 
 ## Install Debian/Ubuntu packages
 
@@ -82,7 +82,7 @@ First import the public key used to sign the repository:<b/>
 Then create the file ''/etc/yum.repos.d/tine20.org.repo'' with following content:
 ```
 [tine20.org-stable] 
-name=Tine20.org repository
+name=Tine 2.0.org repository
 baseurl=http://packages.tine20.org/fedora/stable/$releasever/$basearch
 enabled=1
 gpgcheck=1
@@ -99,7 +99,7 @@ Now update the metadata cache...
 
 # Base configuration file config.inc.php
 
-Tine20 requires a minimal configuration file, that contains at least information about how to connect to the database and an user account for the setup.
+Tine 2.0 requires a minimal configuration file, that contains at least information about how to connect to the database and an user account for the setup.
 
 You can copy and adapt the sample file (config.inc.php.dist) or create your own config.inc.php with the following content:
 
@@ -161,9 +161,9 @@ The 'setup authentication' and 'database' related fields should already been fil
 Optional:
 
 Logging: Specify a logfile for debugging purposes.
-Caching: Folder for Tine20 related caching files.
-Temporary files: Folder for temporary files created by Tine20.
-Session files: Folder for Tine20 session files (if not specified, the folder defined in the variable 'session.save_path' of your php.ini is used).
+Caching: Folder for Tine 2.0 related caching files.
+Temporary files: Folder for temporary files created by Tine 2.0.
+Session files: Folder for Tine 2.0 session files (if not specified, the folder defined in the variable 'session.save_path' of your php.ini is used).
 
 The folders you specify must already exist and be writeable by the webserver user. For security reasons, no other user should have access to them! Also for security reasons this files/folders should never be below your webservers documentroot!
 
@@ -175,9 +175,9 @@ Even if you haven't changed anything, you should re-save the file, because the p
 
 ## Authentication/Accounts
 
-Authentication provider: This is the system Tine20 authenticate against. Leave the backend at 'SQL' and enter an initial admin login name and password. This account you can use later for administrating your installation. Leave all other fields at their default.
+Authentication provider: This is the system Tine 2.0 authenticate against. Leave the backend at 'SQL' and enter an initial admin login name and password. This account you can use later for administrating your installation. Leave all other fields at their default.
 
-Accounts storage: This is the place where Tine20 saves it's account information. Leave the backend at 'SQL' and change the other values to your needs.
+Accounts storage: This is the place where Tine 2.0 saves it's account information. Leave the backend at 'SQL' and change the other values to your needs.
 
 
 Optional:
@@ -197,21 +197,21 @@ If you make any changes, save them by clicking to 'Save config'.
 
 ## Application Manager
 
-This menu allows you to install/uninstall different modules of Tine20. Right-click and choose 'Install application' creates the neccessary requirements in your database and allow users to access this applications.
+This menu allows you to install/uninstall different modules of Tine 2.0. Right-click and choose 'Install application' creates the neccessary requirements in your database and allow users to access this applications.
 
-There are three applications preinstalled (Tinebase, Admin, Addressbook). They are neccessary for Tine20. Uninstalling will damage your installation!
+There are three applications preinstalled (Tinebase, Admin, Addressbook). They are neccessary for Tine 2.0. Uninstalling will damage your installation!
 
-## Securing your Tine20 installation
+## Securing your Tine 2.0 installation
 
-The folder containing your Tine20 installation, needs just to be readable by the user account your webserver is executed as.
+The folder containing your Tine 2.0 installation, needs just to be readable by the user account your webserver is executed as.
 
 If you want your config.inc.php to be updated via GUI, then this is the only file that has to be writeable for the webserver account. If you want this file also to be read-only, you can download the changed file during the GUI setup process.
 
 
 
-# Administrating Tine20 (Optional)
+# Administrating Tine 2.0 (Optional)
 
-After finishing the setup process, go to the Tine20 login page http://your_webserver/path_to_tine/ and login with the initial admin account you had created. Click to the tab 'Tine 2.0' and choose the 'Admin' module.
+After finishing the setup process, go to the Tine 2.0 login page http://your_webserver/path_to_tine/ and login with the initial admin account you had created. Click to the tab 'Tine 2.0' and choose the 'Admin' module.
 
 
 ## User
@@ -233,7 +233,7 @@ Example: If you want to allow/disallow a group to access the calendar, you creat
 
 ## Computers
 
-If you manage Samba with your Tine20 installation, you can add machine accounts here.
+If you manage Samba with your Tine 2.0 installation, you can add machine accounts here.
 
 
 ## Applications
@@ -243,7 +243,7 @@ Allows you to (temporary) enable/disable installed applications and configure th
 
 ## Access Log
 
-Tine20 Logfile (inside the database).
+Tine 2.0 Logfile (inside the database).
 
 How to purge old entries, see the [[FAQ|EN:FAQ]].
 

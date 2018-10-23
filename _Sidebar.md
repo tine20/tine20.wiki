@@ -12,12 +12,14 @@
     - [[Install Howto|EN:Install Howto]]
     - [[Update Howto|EN:Update Howto]]
     - [[FAQ|EN:FAQ]]
+    - [[Translation Howto|EN:translation Howto]]
+    - Operation
+      - [[Async Queue|EN:Queue]]
+    - Integration
+      - [[Asterisk|EN:Asterisk]]
     - Migration
       - [[Postgres-->MySQL|EN:Migrating Postgres to MySQL]]
       - [[MySQL 5.6.4+/Mariadb 10.0.5+|EN:Mysql564--Mariadb1005]]
-    - [[Translation Howto|EN:translation Howto]]
-    - Integrations
-      - [[Asterisk|EN:Asterisk]]
     - Developers
       - [[Build from git|EN:build from git]]
       - [[Development Setup|EN:Development Setup]]

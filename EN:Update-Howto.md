@@ -89,6 +89,12 @@ So currently (October 2017) we have the following (possible) update path
 
 2017.11, 2017.08, 2018.02 -> 2018.11 Business Edition (not yet available)
 
+Another possible way (for example if you have a very old version) is to download/checkout the source (from the repo/release tag) and do the following:
+
+* run "composer install" (see development setup for more information)
+* run "php setup.php --update"
+
+
 External links
 --------------
 

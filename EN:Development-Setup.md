@@ -1,6 +1,8 @@
 # Tine 2.0 Development Setup
 
-*COMING SOON: Docker development setup*
+## Docker Development Setup
+
+See https://github.com/tine20/docker and follow the README instructions.
 
 ## Install node 8+
 see https://nodejs.org/en/download/package-manager/

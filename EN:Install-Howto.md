@@ -74,7 +74,14 @@ apt-get update
 
 5. go to http://www.tine20.org/wiki/index.php/Admins/Install_Howto#Start_the_setup_GUI
 
+## Install openSUSE/SLE packages
+
+Packages can be found at https://build.opensuse.org/package/show/network:groupware:tine20/tine20
+
 ## Install Fedora packages
+
+NOTE: There are no current Fedora packages at the moment. We are looking for a maintainer for them.
+
 First import the public key used to sign the repository:<b/>
  rpm --import http://packages.tine20.org/fedora/repo-key.asc
 

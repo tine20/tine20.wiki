@@ -85,9 +85,13 @@ So currently (October 2017) we have the following (possible) update path
 
 2018.02 -\> 2018.08 Community Edition
 
+2018.08 -\> 2019.02 Community Edition
+
 2016.11, 2017.02 -\> 2017.11 Business Edition
 
-2017.11, 2017.08, 2018.02 -> 2018.11 Business Edition (not yet available)
+2017.11, 2017.08, 2018.02 -> 2018.11 Business Edition
+
+2018.08, 2018.11, 2019.02 -> 2019.11 Business Edition (available in November 2019)
 
 Another possible way (for example if you have a very old version) is to download/checkout the source (from the repo/release tag) and do the following:
 

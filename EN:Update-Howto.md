@@ -81,6 +81,9 @@ So currently (October 2017) we have the following (possible) update path
 
 2017.02 -\> 2017.08 Community Edition
 
+NOTE: there might be a problem with this update path: https://github.com/tine20/tine20/issues/7003
+see https://github.com/tine20/tine20/issues/7003#issuecomment-466916819 for resolving this issue.
+
 2017.08 -\> 2018.02 Community Edition
 
 2018.02 -\> 2018.08 Community Edition

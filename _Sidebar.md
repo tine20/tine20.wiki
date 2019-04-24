@@ -24,6 +24,7 @@
       - [[Build from git|EN:build from git]]
       - [[Development Setup|EN:Development Setup]]
       - [[ApplicationHowto|EN:ApplicationHowto]]
+      - [[Dev tips & tricks|EN:DevTipsNTricks]]
       - Concepts
         - [[Application Layout|EN:Application Layout]]
         - [[JSON-RPC API|EN:JSON-RPC API]]

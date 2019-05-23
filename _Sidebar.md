@@ -15,6 +15,7 @@
     - [[Translation Howto|EN:translation Howto]]
     - Operation
       - [[Async Queue|EN:Queue]]
+      - [[Cli Functions|EN:Cli]]
     - Integration
       - [[Asterisk|EN:Asterisk]]
     - Migration

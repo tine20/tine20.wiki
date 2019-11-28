@@ -1,5 +1,9 @@
 == Howto Tine2.0 Datenbank umstellen von Postgres auf MySQL ==
 
+bitte *setup.php pgsqlMigration* verwenden
+
+*das ist nicht mehr aktuell!*
+
 Vorweg: diese Anleitung basiert zu einem grossen Teil auf dem 
 Posting von mewis im tine20-Forum:
   https://www.tine20.org/forum/viewtopic.php?f=12&p=67500

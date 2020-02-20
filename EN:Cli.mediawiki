@@ -75,6 +75,15 @@ Update Import and Export definitions for all applications.
 
 = Tinebase =
 
+=== Tinebase.undo ===
+
+undo changes made by users to records or un-delete them:
+
+ php tine20.php --method=Tinebase.undo -d -- \
+      record_type=Addressbook_Model_Contact \
+      modification_time=2013-05-08 \
+      modification_account=ACCOUNTID
+
 ===Tinebase.triggerAsyncEvents ===
 
 ==== description ====

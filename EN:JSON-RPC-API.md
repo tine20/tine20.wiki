@@ -95,3 +95,7 @@ The Client can be found in the Zend Framework library, which is part of Tine 2.0
  // logout from Tine 2.0 
  $tine20->logout();
 ```
+
+## Cookies
+
+If you want to send subsequent requests without logging in again each time, you might have to set cookie headers: https://github.com/tine20/tine20/issues/7171

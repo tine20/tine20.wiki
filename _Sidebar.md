@@ -10,6 +10,7 @@
 - [[English|EN:Home]]
     - [[System requirements|EN:System requirements]]
     - [[Install Howto|EN:Install Howto]]
+      - [[Custom Javascript|EN:CustomJS]]
     - [[Update Howto|EN:Update Howto]]
     - [[FAQ|EN:FAQ]]
     - [[Translation Howto|EN:translation Howto]]

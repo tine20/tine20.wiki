@@ -340,14 +340,14 @@ Shorten loginnmes to fit ad samaccountname (20 Chars). And updates Samba options
 
 = Calendar =
 
-=== exportICS ===
+=== exportVCalendar ===
 
 ==== Description ====
 Exports all events of a calendar in ICS format.
 
 ==== Usage Example ====
   php tine20.php --username "tine20admin" --password "tine20password" \
-  --method=Calendar.exportICS 123 > calendarWithID123Events.ics
+  --method Calendar.exportVCalendar -- container_id=CALID filename=/my/export/file.ics
 
 === Calendar.import ===
 

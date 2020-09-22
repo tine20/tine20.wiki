@@ -20,6 +20,8 @@
     - Integration
       - [[Asterisk|EN:Asterisk]]
       - [[Mailserver|EN:Mailserver]]
+    - Synchronization
+      - [[ActiveSync|EN:ActiveSync]]
     - Migration
       - [[Postgres-->MySQL|EN:Migrating Postgres to MySQL]]
       - [[MySQL 5.6.4+/Mariadb 10.0.5+|EN:Mysql564--Mariadb1005]]

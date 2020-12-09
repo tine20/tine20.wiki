@@ -29,7 +29,7 @@ The controller checks ACL, does the history logging, tagging and relations and a
 
 The back-end handles all the complexity of the physical storage and returns a fresh record of the saved album.
 
-=Nameing Conventions=
+=Naming Conventions=
 
 ==File (Class) Names==
  Music/ 

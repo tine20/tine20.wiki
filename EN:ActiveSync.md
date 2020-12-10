@@ -35,3 +35,9 @@ You need to set the ActiveSync config option "defaultPolicy" to assign a policy 
 'ActiveSync' => [
   'defaultPolicy' => '662e22c8a09c3f9b76008b46c8c70d3403689290', // use the 'id' column from tine20_acsync_policy
 ],
+
+## More Information
+
+Detailed specs can be found in the Microsoft documentation: https://docs.microsoft.com/en-us/openspecs/exchange_server_protocols/ms-asprov/
+
+Also see this issue with more questions and answers: howto setup or define active sync device policies #7200

@@ -37,7 +37,7 @@ You need to set the ActiveSync config option "defaultPolicy" to assign a policy 
 ],
 ```
 
-## More Information
+### More Information
 
 Detailed specs can be found in the Microsoft documentation: https://docs.microsoft.com/en-us/openspecs/exchange_server_protocols/ms-asprov/
 

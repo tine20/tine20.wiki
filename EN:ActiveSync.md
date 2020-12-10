@@ -41,4 +41,4 @@ You need to set the ActiveSync config option "defaultPolicy" to assign a policy 
 
 Detailed specs can be found in the Microsoft documentation: https://docs.microsoft.com/en-us/openspecs/exchange_server_protocols/ms-asprov/
 
-Also see this issue with more questions and answers: howto setup or define active sync device policies #7200
+Also see this issue with more questions and answers: howto setup or define active sync device policies #7200 (https://github.com/tine20/tine20/issues/7200)

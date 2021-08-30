@@ -102,9 +102,9 @@ see https://github.com/tine20/tine20/issues/7003#issuecomment-466916819 for reso
 
 2018.08, 2018.11, 2019.02 -> 2019.11 Business Edition
 
-2019.08, 2019.11, 2019.12, 2020.03 -> 2020.11 Business Edition (currently in Alpha)
+2019.08, 2019.11, 2019.12, 2020.03 -> 2020.11 Business Edition
 
-2020.03, 2020.11, 2020.08, 2021.02 -> 2021.11 Business Edition (currently in Beta)
+2020.11, 2020.08, 2021.02 -> 2021.11 Business Edition (currently in Beta)
 
 Another possible way (for example if you have a very old version) is to download/checkout the source (from the repo/release tag) and do the following:
 

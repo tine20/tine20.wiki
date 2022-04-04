@@ -32,7 +32,7 @@ Dovecot supports multiple backends to store user accounts and authentication dat
 
 These are the SQL statement needed to create the 2 tables:
 
-https://github.com/tine20/tine20/tree/master/docs/config/dovecot_tables.sql
+https://github.com/tine20/tine20/blob/main/etc/sql/dovecot_tables.sql
 
 here are some required dovecot config files for the mail setup:
 
@@ -135,7 +135,7 @@ you need to add a new system user "deliver" for this setup and chown /var/mail t
 Configuring Postfix with MySQL backend
 table structure for postfix with mysql:
 
-https://github.com/tine20/tine20/tree/master/docs/config/postfix_tables.sql
+https://github.com/tine20/tine20/blob/main/etc/sql/postfix_tables.sql
 
 here come the main postfix config files:
 

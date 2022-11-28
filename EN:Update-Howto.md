@@ -94,3 +94,7 @@ Another possible way (for example if you have a very old version) is to download
 
   [Backup and Restore]: Backup_and_Restore "wikilink"
   [Install HowTo]: Admins/Install_Howto "wikilink"
+
+### Johannes also has written an article about the Community Edition migration path:
+
+https://www.nohl.eu/tine-20/legacy-migration-path/

@@ -98,3 +98,5 @@ Another possible way (for example if you have a very old version) is to download
 ### Johannes also has written an article about the Community Edition migration path:
 
 https://www.nohl.eu/tine-20/legacy-migration-path/
+
+Also see this discussion about more information about checking out a version from git: https://github.com/tine20/tine20/discussions/7405

@@ -3,13 +3,13 @@ General steps
 
 ### Backup
 
-Before you start, always create a backup of your Tine20 files and your
+Before you start, always create a backup of your tine files and your
 database! Never start without a backup! See [[Backup and Restore|EN:Backup and Restore]] for
 more information on this topic.
 
 ### Replacing the files
 
--   Download the latest version from <http://www.tine20.org/download/>
+-   Download the latest version from <https://github.com/tine20/tine20/releases> (or from https://packages.tine20.org/source/)
     and unpack it. If you use ActiveSync unpack it to the same folder.
 
 -   Copy the config.inc.php & .htaccess from your working installation
@@ -21,7 +21,7 @@ more information on this topic.
 -   Set file permissions (owner, rights, etc) to secure your
     installation. See the [[Install Howto|EN:Install Howto]] for more details.
 
--   Replace the folder with your old Tine20 version with the one
+-   Replace the folder with your old tine version with the one
     containing the new one.
 
 Updating the applications
@@ -48,9 +48,9 @@ It\'s up to you, which one you prefer.
 ### Using the CLI
 
 -   The process for all applications that need to be updated can be
-    started out of your Tine20 folder by running
+    started out of your tine folder by running (if your config file is in a different directory, adjust the parameter)
 
-`php setup.php --update`
+`php setup.php [--config=/etc/tine20] --update`
 
 ### Update third party applications
 
@@ -66,58 +66,31 @@ core or any applications, it is recommended (and supported) to only
 update from a given major version (latest minor release) to the next one
 (again the latest minor release). You can still find the tarball
 downloads of the last minor releases of older version (not older than
-2017) in our download area (see <https://wiki.tine20.org/Releases> or
-<https://packages.tine20.org/source/>). Business Edition packages can be
+2017) in our download area (see <https://packages.tine20.org/source/>). Business Edition packages can be
 found here: <https://packages.tine20.com/maintenance/source/>
 
-So currently (October 2017) we have the following (possible) update path
-(beginning 2013):
+So currently (November 2022) we have the following (possible) update path
+(beginning 2017):
 
-2013.03, 2013.10, 2014.09, 2014.11, 2015.07, 2015.11, 2016.03 -\>
-2016.11 Business Edition
+2017.02.5
+2017.08.11
+2018.02.7
+2018.08.9
+2019.02.8
+2019.08.4
+2019.12.5
+2020.03.4
+2020.08.8
+2021.02.4  
+2021.12.1
+2022.12.1
 
-2013.03, 2013.10, 2014.09, 2014.11, 2015.07, 2015.11, 2016.03, 2016.11,
-2016.09 -\> 2017.02 Community Edition
-
-2017.02 -\> 2017.08 Community Edition
-
-NOTE: there might be a problem with this update path: https://github.com/tine20/tine20/issues/7003
-see https://github.com/tine20/tine20/issues/7003#issuecomment-466916819 for resolving this issue.
-
-2017.08 -\> 2018.02 Community Edition
-
-2018.02 -\> 2018.08 Community Edition
-
-2018.08 -\> 2019.02 Community Edition
-
-2019.02 -\> 2019.08 Community Edition
-
-2019.08 -\> 2019.12 Community Edition
-
-2019.12 -\> 2020.03 Community Edition
-
-2020.03 -\> 2020.08 Community Edition
-
-2020.08 -\> 2021.02 Community Edition
-
-2018.08, 2018.11, 2019.02 -> 2019.11 Business Edition
-
-2019.08, 2019.11, 2019.12, 2020.03 -> 2020.11 Business Edition
-
-2020.11, 2020.08, 2021.02 -> 2021.11 Business Edition (currently in Beta)
+You could also update to the corresponding Business Edition (XXXX.11 - see download links above)
 
 Another possible way (for example if you have a very old version) is to download/checkout the source (from the repo/release tag) and do the following:
 
 * run "composer install" (see development setup for more information)
 * run "php setup.php --update"
-
-
-External links
---------------
-
--   <http://www.andysblog.de/updaten-von-tine-2-0> (german)
--   <http://www.andysblog.de/installation-von-tine-2-0-1-uberarbeit>
-
 
   [Backup and Restore]: Backup_and_Restore "wikilink"
   [Install HowTo]: Admins/Install_Howto "wikilink"

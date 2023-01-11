@@ -18,6 +18,8 @@ more information on this topic.
 -   If you have additional themes installed, you have to copy them also
     to the new folder.
 
+-   If there is no vendor folder, make sure to run `composer install` inside the new folder
+
 -   Set file permissions (owner, rights, etc) to secure your
     installation. See the [[Install Howto|EN:Install Howto]] for more details.
 

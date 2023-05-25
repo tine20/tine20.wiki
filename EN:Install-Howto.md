@@ -77,7 +77,7 @@ After you have read the license and privacy policy, accept both by checking the 
 
 If all requirements are met, you see a green check mark behind them and you can continue.
 
-If one or more checks failed, you have to fix these problems first. See the [[System_requirements|EN:system requirements]] and [[FAQ|EN:FAQ]] for first point of help and consult your PHP and database server documentation.
+If one or more checks failed, you have to fix these problems first. See the [[System_requirements|EN:system requirements]] for first point of help and consult your PHP and database server documentation.
 
 ## Config Manager
 
@@ -171,15 +171,8 @@ Allows you to (temporary) enable/disable installed applications and configure th
 
 tine Logfile (inside the database).
 
-How to purge old entries, see the [[FAQ|EN:FAQ]].
-
 ## Shared Tags
 
 Here you can create tags that are available for all users in specified/all applications.
 
-## Importing
-
-If you migrate from Egroupware, see the [[eGW Migration Howto|EN:eGW Migration Howto]].
-
-If you plan to import users from a CSV-File, see the [[User Import Howto|EN:User Import Howto]].
 

@@ -38,32 +38,40 @@ here are some required dovecot config files for the mail setup:
 
 
 /etc/dovecot/dovecot-sql.conf:
-
+```
 driver = mysql
 connect = host=127.0.0.1 dbname=dovecot user=dbuser password=****
+```
 
 # Default password scheme.
+```
 default_pass_scheme = PLAIN-MD5
+```
 
 # passdb with userdb prefetch
-password_query = SELECT dovecot_users.username AS user, \
-   password, \
-   home AS userdb_home, \
-   uid AS userdb_uid, \
-   gid AS userdb_gid, \
-   CONCAT('*:bytes=', CAST(quota_bytes AS CHAR), 'M') AS userdb_quota_rule \
-   FROM dovecot_users \
+```
+password_query = SELECT dovecot_users.username AS user,
+   password,
+   home AS userdb_home,
+   uid AS userdb_uid,
+   gid AS userdb_gid,
+   CONCAT('*:bytes=', CAST(quota_bytes AS CHAR), 'M') AS userdb_quota_rule
+   FROM dovecot_users
    WHERE dovecot_users.username='%u'
+```
 
 # userdb for deliver
-user_query = SELECT home, uid, gid, \
-   CONCAT('*:bytes=', CAST(quota_bytes AS CHAR), 'M') AS userdb_quota_rule \
-   FROM dovecot_users \
+```
+user_query = SELECT home, uid, gid,
+   CONCAT('*:bytes=', CAST(quota_bytes AS CHAR), 'M') AS userdb_quota_rule
+   FROM dovecot_users
    WHERE dovecot_users.username='%u'
+```
 
 /etc/dovecot/conf.d/01-mail-stack-delivery.conf
 
    # Some general options
+```
    protocols = imap pop3 sieve
    disable_plaintext_auth = yes
    ssl = yes
@@ -73,22 +81,28 @@ user_query = SELECT home, uid, gid, \
    mail_location = maildir:~/Maildir
    auth_username_chars = abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ01234567890.-_@
    first_valid_uid = 100
+```
 
    # IMAP configuration
+```
    protocol imap {
            mail_max_userip_connections = 10
            imap_client_workarounds = outlook-idle delay-newmail
            mail_plugins = quota imap_quota
    }
+```
 
    # POP3 configuration
+```
    protocol pop3 {
            mail_max_userip_connections = 10
            pop3_client_workarounds = outlook-no-nuls oe-ns-eoh
            mail_plugins = quota
    }
+```
 
    # LDA configuration
+```
    protocol lda {
            postmaster_address = postmaster
            mail_plugins = sieve quota
@@ -96,40 +110,47 @@ user_query = SELECT home, uid, gid, \
            deliver_log_format = msgid=%m: %$
            rejection_reason = Your message to <%t> was automatically rejected:%n%r
    }
+```
 
    # Plugins configuration
+```
    plugin {
        sieve=~/.dovecot.sieve
        sieve_dir=~/sieve
        quota = dict:user::proxy::quotadict
    }
+```
 
+```
    dict {
        quotadict = mysql:/etc/dovecot/dovecot-dict-sql.conf
    }
+```
 
 /etc/dovecot/auth.d/01-mail-stack-delivery.auth
 
-   mechanisms = plain login
-   socket listen {
-       master {
-         # Master socket provides access to userdb information. It's typically
-         # used to give Dovecot's local delivery agent access to userdb so it
-         # can find mailbox locations.
-         path = /var/run/dovecot/auth-master
-         mode = 0600
-         # Default user/group is the one who started dovecot-auth (root)
-         user = deliver
-         #group = 
-       }
-           client {
-                   path = /var/spool/postfix/private/dovecot-auth
-                   mode = 0660
-                   user = postfix
-                   group = postfix
-           }
-   }
-you need to add a new system user "deliver" for this setup and chown /var/mail to belong this deliver user.
+```
+    mechanisms = plain login
+    socket listen {
+        master {
+            # Master socket provides access to userdb information. It's typically
+            # used to give Dovecot's local delivery agent access to userdb so it
+            # can find mailbox locations.
+            path = /var/run/dovecot/auth-master
+            mode = 0600
+            # Default user/group is the one who started dovecot-auth (root)
+            user = deliver
+            #group = 
+        }
+        client {
+            path = /var/spool/postfix/private/dovecot-auth
+            mode = 0660
+            user = postfix
+            group = postfix
+        }
+    }
+```
+you need to add a new system user "deliver" for this setup and `chown` /var/mail to belong this deliver user.
 
 
 Configuring Postfix with MySQL backend
@@ -142,6 +163,7 @@ here come the main postfix config files:
 
 /etc/postfix/main.cf:
 
+```
    smtpd_banner = $myhostname ESMTP $mail_name (Ubuntu)
    biff = no
 
@@ -221,11 +243,14 @@ here come the main postfix config files:
    hosts    = 127.0.0.1
    dbname   = postfix
    query    = SELECT 1 FROM smtp_users WHERE username='%s' AND forward_only=0
+```
 
 and add this lines to the bottom of /etc/postfix/master.cf:
 
+```
    dovecot   unix  -       n       n       -       -       pipe 
      flags=DRhu user=deliver:deliver argv=/usr/lib/dovecot/deliver -c /etc/dovecot/conf.d/01-mail-stack-delivery.conf -f ${sender} -d ${user}@${nexthop} -n -m ${extension}
+```
 
 Installing Tine 2.0 with dovecot/postfix settings (CLI)
 install tine 2.0 with this CLI command (adjust your mailsettings, initial user name / pw and the uid/gid of your deliver user (both 999 in this example)):

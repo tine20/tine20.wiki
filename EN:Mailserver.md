@@ -219,25 +219,31 @@ here come the main postfix config files:
    virtual_mailbox_domains = mysql:/etc/postfix/sql/sql-virtual_mailbox_domains.cf
    virtual_mailbox_maps = mysql:/etc/postfix/sql/sql-virtual_mailbox_maps.cf
    virtual_alias_maps = mysql:/etc/postfix/sql/sql-virtual_alias_maps_aliases.cf
+```
 
 /etc/postfix/sql/sql-virtual_alias_maps_aliases.cf
 
+```
    user     = dbuser
    password = *****
    hosts    = 127.0.0.1
    dbname   = postfix
    query    = SELECT destination FROM smtp_destinations WHERE source='%s'
+```
 
 /etc/postfix/sql/sql-virtual_mailbox_domains.cf
 
+```
    user     = dbuser
    password = *****
    hosts    = 127.0.0.1
    dbname   = postfix
    query    = SELECT DISTINCT 1 FROM smtp_destinations WHERE SUBSTRING_INDEX(source, '@', -1) = '%s';
+```
 
 /etc/postfix/sql/sql-virtual_mailbox_maps.cf
 
+```
    user     = dbuser
    password = *****
    hosts    = 127.0.0.1

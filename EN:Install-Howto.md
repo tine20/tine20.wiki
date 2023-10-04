@@ -4,9 +4,6 @@ Installation Guide
 NOTE: a more up to date version of this guide can be found here: https://tine-docu.s3web.rz1.metaways.net/operators/Installation_Guide/
 
 
-***
-
-
 This guide describes how to install tine with a MySQL/MariaDB database (including account and authentication backend).
 
 Check the [[System_requirements|EN:system requirements]] to find out, which other databases are supported and adapt the configuration to your needs.
